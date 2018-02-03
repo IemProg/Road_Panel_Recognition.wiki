@@ -8,9 +8,9 @@ Image: [[https://github.com/IemProg/Road_Panel_Recognition/blob/master/18518123_
 2. RaspberryPi
 3. Camera.
 4. Broadboard + H-Bridge(IC L293D) + Resistors(10K) + Jumpers.
-
+ 
+# Team Members:
+Special thanks for: <3 Sid Ali, Yasso and Rym !! <3
 
 # Contribute 
 for contributions see the [[contributing]] guide.
-
-
