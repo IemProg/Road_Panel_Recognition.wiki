@@ -2,7 +2,7 @@ Welcome to the **Road_Panel_Recognition**!
 
 # How it works:
 It's an embedded systems which uses machine learning to detect road panels caputured from Camera attached to RaspberryPi, which controls a robotic car.
-
+Image: [[https://github.com/IemProg/Road_Panel_Recognition/blob/master/18518123_1418681988152515_1968044336198430922_o.jpg]]
 # Project requirements:
 1. Arduino Uno
 2. RaspberryPi
